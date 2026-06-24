@@ -136,6 +136,25 @@
 ::-webkit-scrollbar-thumb { background: #c99a14; border-radius: 3px; }
 ::-webkit-scrollbar-thumb:hover { background: #e6b022; }
 
+/* ===== Geometric Section Borders (anthropic-design) ===== */
+.section-border-top {
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+.section-border-bottom {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+.pricing-item {
+  border-left: 2px solid transparent;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+.pricing-item:hover {
+  border-left-color: #c99a14;
+  background: rgba(201, 168, 76, 0.03);
+}
+.pricing-item.featured {
+  border-left-color: #c99a14;
+}
+
 /* ===== Focus States (accessibility-auditor) ===== */
 a:focus-visible,
 button:focus-visible,
